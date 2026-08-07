@@ -1,0 +1,36 @@
+/* styles.css */
+:root {
+  --income-color: #16a34a;
+  --expense-color: #dc2626;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.badge-income {
+  background-color: #dcfce7;
+  color: var(--income-color);
+  font-weight: 600;
+}
+
+.badge-expense {
+  background-color: #fee2e2;
+  color: var(--expense-color);
+  font-weight: 600;
+}
+
+.amount-income {
+  color: var(--income-color);
+  font-weight: 700;
+}
+
+.amount-expense {
+  color: var(--expense-color);
+  font-weight: 700;
+}
+
+.btn-delete-tx {
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+}
